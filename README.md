@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://personal-portfolio-liard-mu-10.vercel.app/">
+  <a href="https://priyanshu-shekhawat.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/priyanshu-shekhawat/">
@@ -38,15 +38,15 @@
 
 ## About Me
 
-I'm a third-year B.Tech Information Technology student at SKIT Jaipur, interested in building software that solves real-world problems.
+I'm a third-year B.Tech Information Technology student at SKIT Jaipur, focused on backend engineering, full-stack development and Generative AI.
 
-My primary focus is backend engineering, full-stack development, and Generative AI. I enjoy understanding how systems work internally, exploring architectural decisions, and turning ideas into functional applications.
+I enjoy understanding how software systems work internally, exploring architectural decisions and turning ideas into functional applications. My current focus is building reliable backend systems and strengthening my understanding of system design.
 
 - Currently building **HookShield — a Webhook Reliability Platform**
 - Previously worked as a Web Development Intern at **Amigzo Technologies**
 - Solved **450+ Data Structures and Algorithms problems**
 - Exploring **System Design, Distributed Systems and Advanced Backend Engineering**
-- Interested in building reliable, scalable and maintainable software
+- Building practical applications with modern web technologies and LLM APIs
 - Open to **Software Engineering, Backend and Full-Stack internship opportunities**
 
 ---
@@ -61,7 +61,7 @@ My primary focus is backend engineering, full-stack development, and Generative 
 
 A backend-focused platform designed to make webhook delivery reliable, observable and fault-tolerant.
 
-**Planned capabilities:**
+**Planned Capabilities:**
 
 - Reliable webhook ingestion and delivery
 - Asynchronous background job processing
@@ -77,81 +77,84 @@ A backend-focused platform designed to make webhook delivery reliable, observabl
   <img src="https://skillicons.dev/icons?i=ts,nodejs,express,postgres,redis,docker,react" />
 </p>
 
-> Building this project to explore real-world backend architecture, asynchronous processing and system reliability.
+> Building this project to explore real-world backend architecture, asynchronous processing, event-driven systems and system reliability.
+
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyanshu-3010/HookShield)
 
 ---
 
-<!-- ==================== PROJECTS ==================== -->
+<!-- ==================== FEATURED PROJECTS ==================== -->
 
 ## Featured Projects
 
-### Potato — AI Food Delivery Assistant
+### 🥔 Potato — AI Food Delivery Assistant
 
-A domain-specific AI-powered conversational assistant built for food and delivery-related queries.
+An AI-powered conversational assistant designed specifically for food and delivery-related queries, with real-time streaming responses and conversational context.
 
-- Context-aware conversational memory
+**Key Features:**
+
 - Real-time streaming AI responses
-- Gemini LLM integration
+- Context-aware conversation handling
+- Google Gemini LLM integration
 - Web search integration using Tavily
 - Domain-specific query validation
-- Backend API testing and deployment
+- RESTful backend APIs
+- Automated API testing using Supertest
 
-**Tech Stack:** `JavaScript` `Node.js` `Express.js` `Gemini API` `Tavily`
+**Tech Stack:** `JavaScript` `Node.js` `Express.js` `Gemini API` `Tavily` `Supertest`
 
-[View Repository](https://github.com/Priyanshu-3010/potato-food-delivery-chatbot)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=render&logoColor=white)](https://potato-food-delivery-chatbot.onrender.com/)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyanshu-3010/potato-food-delivery-chatbot)
+
+> Hosted on Render. The application may take a few moments to start after inactivity.
 
 <br/>
 
-### URL Shortener — Authentication & Analytics
+### 🔗 Shortly — URL Shortener & Analytics
 
-A full-stack URL management application with user authentication and visit tracking.
+A full-stack URL management platform with secure authentication, custom aliases and click analytics.
+
+**Key Features:**
 
 - Unique short URL generation
+- Custom URL aliases
 - JWT-based authentication
+- Secure password hashing using bcrypt
+- Auto-refreshing click analytics
 - User-specific URL management
-- Click tracking and visit analytics
+- Input validation and rate limiting
 - Server-side rendering using EJS
-- MongoDB persistence and input validation
+- MongoDB Atlas integration
 
-**Tech Stack:** `JavaScript` `Node.js` `Express.js` `MongoDB` `JWT` `EJS`
+**Tech Stack:** `JavaScript` `Node.js` `Express.js` `MongoDB` `JWT` `EJS` `bcrypt`
 
-[View Repository](https://github.com/Priyanshu-3010/URL-Shortner)
-
-<br/>
-
-### Expense Tracker — MERN Stack
-
-A full-stack application for managing and tracking personal expenses.
-
-- Expense creation and management
-- RESTful backend APIs
-- Database integration
-- Expense organization and visualization
-- Frontend and backend integration
-
-**Tech Stack:** `MongoDB` `Express.js` `React` `Node.js`
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Under_Maintenance-EAB308?style=for-the-badge&logo=vercel&logoColor=white)](https://url-shortner-one-navy.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyanshu-3010/URL-Shortner)
 
 <br/>
 
-### Personal Portfolio
+### 🌐 Personal Portfolio
 
-A personal developer portfolio showcasing my projects, technical skills, experience and development journey.
+A personal developer portfolio showcasing my projects, technical experience, skills and software engineering journey.
 
 **Tech Stack:** `Next.js` `React` `Tailwind CSS` `Vercel`
 
-[Live Website](https://personal-portfolio-liard-mu-10.vercel.app/) • [Repository](https://github.com/Priyanshu-3010/Personal_Portfolio)
+[![Live Website](https://img.shields.io/badge/Live_Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://priyanshu-shekhawat.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyanshu-3010/Personal_Portfolio)
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
+<!-- ==================== TECHNICAL SKILLS ==================== -->
 
-## Technical Arsenal
+## Technical Skills
 
 ### Programming Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=cpp,js,python" />
 </p>
+
+`C++` `JavaScript` `Python` `SQL`
 
 ### Frontend Development
 
@@ -165,13 +168,15 @@ A personal developer portfolio showcasing my projects, technical skills, experie
   <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
-`REST APIs` `Authentication` `JWT` `Middleware` `SSR` `API Testing`
+`REST APIs` `Authentication` `Authorization` `JWT` `Middleware` `SSR` `API Testing`
 
 ### Databases
 
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
+
+`MongoDB` `Mongoose` `MySQL` `Database Design`
 
 ### Generative AI
 
@@ -180,6 +185,8 @@ A personal developer portfolio showcasing my projects, technical skills, experie
 ![Embeddings](https://img.shields.io/badge/Embeddings-7C3AED?style=flat-square)
 ![Vector Search](https://img.shields.io/badge/Vector_Search-2563EB?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-059669?style=flat-square)
+
+`Prompt Engineering` `Cosine Similarity` `LLM Integration` `Streaming Responses`
 
 ### Development Tools
 
@@ -192,6 +199,8 @@ A personal developer portfolio showcasing my projects, technical skills, experie
 <p>
   <img src="https://skillicons.dev/icons?i=ts,postgres,redis,docker" />
 </p>
+
+`TypeScript` `PostgreSQL` `Redis` `Docker` `System Design`
 
 ---
 
@@ -236,14 +245,15 @@ Software Engineering
 
 `May 2026 – July 2026`
 
-- Worked on an AI-powered food delivery conversational assistant.
-- Integrated LLM APIs, conversation handling and streaming responses.
-- Developed and tested backend APIs.
-- Gained practical experience in application development and deployment.
+- Developed an AI-powered food delivery conversational assistant.
+- Integrated LLM APIs, conversational context and streaming responses.
+- Developed and tested backend REST APIs.
+- Worked with application deployment and environment configuration.
+- Gained practical experience in backend development and AI integration.
 
 ---
 
-<!-- ==================== GITHUB STATS ==================== -->
+<!-- ==================== GITHUB ANALYTICS ==================== -->
 
 ## GitHub Analytics
 
@@ -262,6 +272,7 @@ Software Engineering
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Priyanshu-3010&bg_color=0D1117&color=58A6FF&line=2563EB&point=FFFFFF&area=true&hide_border=true" />
 </p>
 
+
 ---
 
 <!-- ==================== CONNECT ==================== -->
@@ -271,11 +282,14 @@ Software Engineering
 I'm open to software engineering internships, technical collaborations and opportunities to work on meaningful products.
 
 <p align="center">
-  <a href="https://personal-portfolio-liard-mu-10.vercel.app/">
+  <a href="https://priyanshu-shekhawat.vercel.app/">
     <img src="https://img.shields.io/badge/Visit_My_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/priyanshu-shekhawat/">
     <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://x.com/Anonymous200530">
+    <img src="https://img.shields.io/badge/Follow_on_X-000000?style=for-the-badge&logo=x&logoColor=white" />
   </a>
   <a href="mailto:priyanshu.30oct20@gmail.com">
     <img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
