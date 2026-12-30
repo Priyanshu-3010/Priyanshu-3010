@@ -128,7 +128,7 @@ A full-stack URL management platform with secure authentication, custom aliases 
 
 **Tech Stack:** `JavaScript` `Node.js` `Express.js` `MongoDB` `JWT` `EJS` `bcrypt`
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Under_Maintenance-EAB308?style=for-the-badge&logo=vercel&logoColor=white)](https://url-shortner-one-navy.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Under_Maintenance-EAB308?style=for-the-badge&logo=vercel&logoColor=white)](https://tryshortly.vercel.app/login)
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyanshu-3010/URL-Shortner)
 
 <br/>
